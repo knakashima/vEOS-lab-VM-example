@@ -80,7 +80,7 @@ telnet localhost 5011  # TOR1
 ./deploy-veos-qemu.py deploy --image /path/to/vEOS64-lab-4.35.1F.qcow2
 
 # Check status
-./show-fabric-status.sh
+./deploy-veos-qemu.py status
 ```
 
 ## Managing VMs

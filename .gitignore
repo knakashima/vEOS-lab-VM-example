@@ -1,0 +1,7 @@
+*.qcow2
+*.vmdk
+*.iso
+*.tar.gz
+*.log
+veos-vms/
+veos-vms-test/
